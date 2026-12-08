@@ -53,8 +53,8 @@ export const Guidewire_DATA: CoPPageData = {
   members: [
     // EO Region — Certified
     {
-      name: 'Nagarajappa',
-      initials: 'Kushal',
+      name: 'Kushal Nagarajappa',
+      initials: 'KN',
       levelLabel: 'Certified',
       levelColor: '#A100FF',
       levelBg: '#F5E6FF',
@@ -71,8 +71,8 @@ export const Guidewire_DATA: CoPPageData = {
       tags: ['ClaimCenter'],
     },
     {
-      name: 'Zubair',
-      initials: 'Mohammed',
+      name: 'Zubair Mohammed',
+      initials: 'ZM',
       levelLabel: 'Certified',
       levelColor: '#A100FF',
       levelBg: '#F5E6FF',
@@ -279,10 +279,11 @@ export const Guidewire_DATA: CoPPageData = {
       day: '01',
       month: 'Jun 2026',
       title: 'Guidewire Developer Training',
-      desc: 'Comprehensive developer training covering Guidewire platform fundamentals and best practices. Ongoing program for QBE team.',
+      desc: 'Comprehensive developer training covering Guidewire platform fundamentals and best practices for the QBE team. Completed Aug 2026.',
       type: 'Training',
-      time: 'Ongoing',
+      time: '',
       accentColor: '#dc2626',
+      completed: true,
     },
     {
       day: 'TBC',
@@ -292,6 +293,16 @@ export const Guidewire_DATA: CoPPageData = {
       type: 'Workshop',
       time: 'TBC',
       accentColor: '#dc2626',
+    },
+    {
+      day: '01',
+      month: 'Nov 2026',
+      title: 'Guidewire ClaimCenter Training',
+      desc: 'Guidewire ClaimCenter training for the QBE team, covering claims lifecycle, configuration and integration.',
+      type: 'Training',
+      time: '',
+      accentColor: '#dc2626',
+      completed: true,
     },
   ],
   joinInterests: ['General', 'PolicyCenter', 'BillingCenter', 'ClaimCenter', 'Gosu Development', 'Certifications'],
@@ -303,11 +314,11 @@ export const Guidewire_DATA: CoPPageData = {
   spotlight: {
     title: 'Top SME',
     desc: 'Recognising our most active Guidewire Subject Matter Experts.',
-    names: ['Nagarajappa', 'Master Nishant', 'Zubair'],
+    names: ['Kushal Nagarajappa', 'Master Nishant', 'Zubair Mohammed'],
   },
   celebrateLearning: {
     title: 'Guidewire Learning Achievers',
     desc: 'recognising outstanding commitment to Guidewire professional development and certification excellence.',
-    names: ['Nagarajappa', 'Prakash Prakash', 'Zubair'],
+    names: ['Kushal Nagarajappa', 'Prakash Prakash', 'Zubair Mohammed'],
   },
 }
