@@ -303,7 +303,7 @@ export const Guidewire_DATA: CoPPageData = {
   spotlight: {
     title: 'Top SME',
     desc: 'Recognising our most active Guidewire Subject Matter Experts.',
-    names: ['Nagarajappa', 'Prakash Prakash', 'Zubair'],
+    names: ['Nagarajappa', 'Master Nishant', 'Zubair'],
   },
   celebrateLearning: {
     title: 'Guidewire Learning Achievers',
