@@ -286,15 +286,6 @@ export const Guidewire_DATA: CoPPageData = {
       completed: true,
     },
     {
-      day: 'TBC',
-      month: 'Jul 2026',
-      title: 'Guidewire Certification Deep Dive',
-      desc: 'Session on Guidewire certification tracks and hands-on Gosu development practice.',
-      type: 'Workshop',
-      time: 'TBC',
-      accentColor: '#dc2626',
-    },
-    {
       day: '01',
       month: 'Nov 2026',
       title: 'Guidewire ClaimCenter Training',
